@@ -1,2 +1,3 @@
 # ZenHub
-ZenHub are best scripts
+Use ZenHub wisely.
+Thank You!
